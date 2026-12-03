@@ -670,7 +670,7 @@ SUBSTITUTE:utt (@FMV)(@FMVdic) TARGET (<vdic>) (0 VFIN LINK -1 @SUBJ> LINK *-1 C
 SUBSTITUTE:utt (@FMV)(@FMVdic) TARGET (<vdic>) (0 VFIN LINK -1 COMMA OR ALL-CITATION LINK 2 EOS OR COMMA) ;	
 	## «Manne ien gaavhtan, mohte juktie daarpesjien dam», buerkiestægan.
 	## «Manne ien gaavhtan, mohte juktie daarpesjien dam» buerkiestægan.
-	## ”Jïh nov aaj”, tjïertestægan, ”iktesth tjoevere luhpiem gihtjedh.”
+	## ”Jïh nov aaj”, tjïertestægan, ”iktesth tjoevere luhpiem gihtjedh.” <sma>
 	
 SUBSTITUTE:utt (@IMV)(@IMVdic) TARGET (<vdic>) (*1 (":") BARRIER @V LINK 1 ALL-CITATION) ;
 	## Ja lea dadjan: "Ale nohka mu nalde!"
@@ -755,7 +755,7 @@ SUBSTITUTE:SubV=FS-ADVL>mv (@FMV)(@FS-ADVL>) TARGET V (*-1 ADVL-COMP OR CS BARRI
 	## Ja vaikko presideanta logai daid dárbbašlažžan ođđasit guorahallat, ii mieđihan son Sámedikki boastut bargan.
 SUBSTITUTE:SubV=FS-<ADVLmv (@FMV)(@FS-<ADVL) TARGET V (*-1 CC OR COMMA BARRIER @V OR Rel OR @CVP OR MCL-CONJ LINK NOT 0 MCL-CONJ LINK *-1 (@FS-<ADVL) BARRIER @V OR MCL-CONJ)(NEGATE *1 (@<SUBJ)) ;  # coordination, if there is no subject in the new clause
 SUBSTITUTE:SubV=FS-ADVL>mv (@FMV)(@FS-ADVL>) TARGET V (*-1 CC OR COMMA BARRIER @V OR Rel OR @CVP OR MCL-CONJ LINK NOT 0 MCL-CONJ LINK *-1 (@FS-ADVL>) BARRIER @V OR MCL-CONJ)(NEGATE *1 (@<SUBJ))(NEGATE -1 @SUBJ> OR @OBJ> OR @ADVL> LINK *-1 COMMA BARRIER (*) - @>N LINK *-1 (@FS-ADVL>) BARRIER @V OR MCL-CONJ LINK *-1 @CVP BARRIER @V OR MCL-CONJ);  # coordination, if there is no subject in the new clause
-	#$ Eevre goh skïemtjelasse domtoe, dohkoe geasadovvem, juktie raakte tjoeverem aelkedh vaedtsedh monnen jaevrien gåajkoe.
+	#$ Eevre goh skïemtjelasse domtoe, dohkoe geasadovvem, juktie raakte tjoeverem aelkedh vaedtsedh monnen jaevrien gåajkoe. <sma>
 
 # some relative clauses introduced by adverbs
 SUBSTITUTE:SubV=FS-Naux (@FAUX) (@FS-N<) TARGET V (*-1 ("gos") OR ("gosa") BARRIER VFIN OR COMMA LINK *-1 N OR Po or DOPPE OR DOHKO BARRIER NOT-COMMA) ;
@@ -770,7 +770,7 @@ SUBSTITUTE:SubVmain=FS-<ADVLaux (@FAUX)(@FS-<ADVL) TARGET V (*-1 ADVL-COMP OR CS
 SUBSTITUTE:SubVmain=FS-<ADVLaux (@FAUX)(@FS-<ADVL) TARGET V (*-1 ADVL-COMP OR CS BARRIER @V OR Rel OR @CVP OR (";")) (*-2 @FMVdic)(NOT *1 @FV BARRIER S-BOUNDARY) ;
 SUBSTITUTE:SubVmain=FS-ADVL>aux (@FAUX)(@FS-ADVL>) TARGET V (*-1 ADVL-COMP OR CS BARRIER @V OR Rel OR @CVP OR (";"))(*1 @FV OR @FMVdic) ;
 	## Go galggai bargat rehkenastimiin sus šattai álo oaivvebávččas.
-	## ”Eevre goh skïemtjelasse domtoe, dohkoe geasadovvem, juktie raakte tjoeverem aelkedh vaedtsedh monnen jaevrien gåajkoe”, Inger Anne låasa.
+	## ”Eevre goh skïemtjelasse domtoe, dohkoe geasadovvem, juktie raakte tjoeverem aelkedh vaedtsedh monnen jaevrien gåajkoe”, Inger Anne låasa. <sma>
 SUBSTITUTE:SubVmain=FS-ADVLaux (@FAUX) (@FS-<ADVL) TARGET V (*-1 CC BARRIER @V OR Rel OR @CVP OR @SUBJ> LINK NOT 0 MCL-CONJ LINK *-1 (@FS-<ADVL) BARRIER VFIN OR COMMA)(NEGATE *1 (@<SUBJ)) ;  # coordination
 SUBSTITUTE:SubVmain=FS-ADVLaux (@FAUX) (@FS-ADVL>) TARGET V (*-1 CC BARRIER @V OR Rel OR @CVP OR @SUBJ> LINK NOT 0 MCL-CONJ LINK *-1 (@FS-ADVL>) BARRIER VFIN OR COMMA)(NEGATE *1 (@<SUBJ)) ;  # coordination
 SUBSTITUTE (@FAUX) (@FS-<ADVL) TARGET V (0 (Neg Ind) LINK *-1 @FS-<ADVL BARRIER VFIN)(*1 @FMV OR @FAUX OR @FMVdic) ;
@@ -957,7 +957,7 @@ SETPARENT:SetFS-NtoHum @FS-N< TO (*-1 RELHUM BARRIER @V OR Rel LINK **-1 N OR Pr
 # the parent of an infinite mainverb is the aux
 SETPARENT:SetMVtoAUX NONVFIN TO (0 (<mv>) LINK *1 <aux> BARRIER OBJ-COMP OR ADVL-COMP OR Rel OR @CVP) ;
 SETPARENT:SetMVtoV NONVFIN TO (0 (<mv>) LINK *-1 V) ;  # infinite vfin
-	## Miehtjesne hov lægan maanide ööhpehtamme guktie {barkedh} jïh tjöönghkedh.
+	## Miehtjesne hov lægan maanide ööhpehtamme guktie {barkedh} jïh tjöönghkedh. <sma>
 SETPARENT:SetMVtoAUX NONVFIN TO (0 (<mv>) LINK *-1 <aux> BARRIER (<mv>)) ;
 SETPARENT:SetAUXtoAUX NONVFIN + <aux> TO (*-1 <aux>) ; # the parents of an infinite aux is the finite aux
 SETPARENT:SetMVToRoot @IMV + COPULAS (-1 COMMA LINK NOT *-1 <aux> BARRIER <mv>) TO (@0 (*)) ;  # leamaš 
@@ -1038,9 +1038,9 @@ SETPARENT @ADVL>SUBJ TO (*1 SUBJ) ;
 SETPARENT:SetObjToLeftMv <OBJ TO (*-1 (<mv>) OR (Neg Foc/ge) BARRIER S-BOUNDARY OR @-FSUBJ>) ;
 
 SETPARENT:SetObjToLeftMvConjDrop (N Pl Nom @<OBJ) TO (-1 (N Pl Nom @<OBJ)) ;
-	## Gosse lea moerh tjoehpestamme jïh håålesjamme, dellie galka åeksieh doerkh tjåanghkan bïejedh.
+	## Gosse lea moerh tjoehpestamme jïh håålesjamme, dellie galka åeksieh doerkh tjåanghkan bïejedh. <sma>
 	
-SETPARENT:SetObjToLeftMvConjDrop (N Pl Acc @<OBJ) TO (-1 (N Pl Acc @<OBJ)) ;
+SETPARENT:SetObjToLeftMvConjDrop (N Pl Acc @<OBJ) TO (-1 (N Pl Acc @<OBJ)) ; <sma>
 
 SETPARENT:SetObjToRightMv2 OBJ> TO (*1 S-BOUNDARY LINK *1 COMMA LINK *1 <mv> ) ;
 SETPARENT:SetObjToRightMv3 OBJ> TO (*1 @HNOUN BARRIER <mv> ) ;
@@ -1063,7 +1063,7 @@ SETPARENT:crk_SetObjToLeftMv @<GOAL TO (*-1 @FMV BARRIER S-BOUNDARY) ;
 
 ### Advl
 SETPARENT:SetAdvlToSubj @<ADVL TO (*-1 SUBJ) ;
-	## Mov mænngan båata dihte gie manneste veaksahkåbpoe.
+	## Mov mænngan båata dihte gie manneste veaksahkåbpoe. <sma>
 SETPARENT:SetAdvlToLeftMv @<ADVL TO (*-1 (<mv>) OR @HNOUN OR @SUBJ) ;
 SETPARENT:SetAdvlToLeftNeg @<ADVL TO (*-1 Neg BARRIER S-BOUNDARY OR @-FSUBJ> OR (<mv>)) ;
 SETPARENT:SetAdvlToRightMv @ADVL> TO (*1 (<mv>) OR @HNOUN OR @SUBJ) ;
@@ -1112,7 +1112,7 @@ SETPARENT @<SPRED TO (*-1 (<mv>) OR @HNOUN OR @SUBJ BARRIER @<SPRED);
 	## Mov mænngan båata dihte gie manneste veaksahkåbpoe.
 SETPARENT @SPRED> TO (*1 (<mv>) OR @HNOUN BARRIER Rel OR S-BOUNDARY);
 SETPARENT @SPRED> TO (*1 @SUBJ BARRIER Rel OR S-BOUNDARY OR COPULA);
-	## Juktie daerpies hov vuejedh, ihke vïnhtse, viermieh, beapmoe jïh jïjjedimmiedaeverh tjoeverigan buektedh.
+	## Juktie daerpies hov vuejedh, ihke vïnhtse, viermieh, beapmoe jïh jïjjedimmiedaeverh tjoeverigan buektedh. <sma>
 SETPARENT @-FSPRED> TO (*1 NONVFIN BARRIER Rel OR S-BOUNDARY);
 SETPARENT @-F<SPRED TO (*-1 NONVFIN LINK NOT 0 @MV) ;
 
@@ -1197,16 +1197,16 @@ SETPARENT:Coord $$COORD TO (*-1 COMMA OR @CNP BARRIER @V OR S-BOUNDARY OR $$COOR
 
 	# A relative clause inbetween	
 SETPARENT:Coord $$COORD TO (*-1 COMMA OR @CNP BARRIER @V OR S-BOUNDARY OR $$COORD LINK *-1 @FS-N< LINK *-1 Rel LINK -1 $$COORD + <ctjHead>);
-	## Mænngan jïjtsh maanah åadtjoejigan, dellie lægan veele gïehtjedamme ahte maanah aaj galkin lïeredh ovmessie barkoem mij lea miehtjesne, jïh nimhtie aaj {maahtoem} mij daase govlesåvva.
+	## Mænngan jïjtsh maanah åadtjoejigan, dellie lægan veele gïehtjedamme ahte maanah aaj galkin lïeredh ovmessie barkoem mij lea miehtjesne, jïh nimhtie aaj {maahtoem} mij daase govlesåvva. <sma>
 
 
 	# three (nominal) coordinates
 SETPARENT:Coord $$COORD TO (*-1 COMMA OR @CNP BARRIER @V OR S-BOUNDARY OR $$COORD LINK *-1 $$COORD BARRIER COORD LINK *-1 COMMA OR @CNP BARRIER @V OR S-BOUNDARY LINK *-1 $$COORD + <ctjHead> BARRIER COORD);
-	## Isak Marc Hætta, Æjsa jïh altese gåmma Inger Anne lægan eadtjohke gosse miehtjien bïjre soptsesteminie.
+	## Isak Marc Hætta, Æjsa jïh altese gåmma Inger Anne lægan eadtjohke gosse miehtjien bïjre soptsesteminie. <sma>
 	
 	# four (nominal) coordinates
 SETPARENT:Coord $$COORD TO (*-1 COMMA OR @CNP BARRIER @V OR S-BOUNDARY OR $$COORD LINK *-1 $$COORD BARRIER COORD LINK *-1 COMMA OR @CNP BARRIER @V OR S-BOUNDARY LINK *-1 $$COORD BARRIER COORD LINK *-1 COMMA OR @CNP BARRIER @V OR S-BOUNDARY LINK *-1 $$COORD + <ctjHead> BARRIER COORD);
-	## Juktie daerpies hov vuejedh, ihke vïnhtse, viermieh, beapmoe jïh jïjjedimmiedaeverh tjoeverigan buektedh.
+	## Juktie daerpies hov vuejedh, ihke vïnhtse, viermieh, beapmoe jïh jïjjedimmiedaeverh tjoeverigan buektedh. <sma>
 
 # coordination of @>N
 SETPARENT:>NCoord @>N TO (*-1 COMMA OR CC BARRIER @CLAUSE LINK *-1C @>N + <ctjHead> BARRIER @CLAUSE);
