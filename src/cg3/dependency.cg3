@@ -988,7 +988,7 @@ SETPARENT:SetPcleToWord @PCLE TO (1 WORD);
 	## Dagke båateme leah mijjem mirhkedh?
 	
 SETPARENT:SetPcleToWord @PCLE (NEGATE -1 CS) TO (-1 WORD);
-	#$ juktie raakte tjoeverem aelkedh vaedtsedh monnen jaevrien gåajkoe.
+	#$ juktie raakte tjoeverem aelkedh vaedtsedh monnen jaevrien gåajkoe. <sma>
 	## Gávpoga poarttat eai goassege dahppojuvvo beaivet, ii ge idja šat leat.
 
 SETPARENT:SetPcleToWord ("goh" @PCLE) TO (*-1 ConNeg OR <mv> LINK *-1 (V Neg));
@@ -1321,7 +1321,7 @@ SETPARENT:ADVLsentenceToSentence @FS-ADVL> TO (*1 (<mv>));
     # the finite verb of a subclause should go to the main verb of the main clause to its right
 	## Go Liná lea boahtán ruoktot maŋŋel skuvlla, manai son njuolga Busi lusa.
 SETPARENT:ADVLsentenceToSentence @FS-ADVL> TO (*1 (<mv>) + @FS-IMV LINK *1 (<mv>) + @FS-IMV LINK *1 (<mv>));
-	## Gosse lea galhkeme göölemistie, jïh gosse jaevrie lea guelieh vadteme, dellie galka bueriesjugniedidh jïh gijhtedh.
+	## Gosse lea galhkeme göölemistie, jïh gosse jaevrie lea guelieh vadteme, dellie galka bueriesjugniedidh jïh gijhtedh. <sma>
 
 SETPARENT:ADVLsentenceToSentence @FS-<ADVL TO (*-1 (<mv>));
     # the finite verb of a subclause should go to the main verb of the main clause to its left
