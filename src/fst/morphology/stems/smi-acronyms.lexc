@@ -407,6 +407,7 @@ SUPU+N+Prop+Sem/Org+ACR:SUPU ACRO_ACCRA ;
 TDK+N+Prop+Sem/Org+ACR:TDK ACRO_cons ;
 USSR+N+Prop+Sem/Plc+ACR:USSR ACRO_cons ;
 Nussir% ASA+MWE+N+Prop+Sem/Org+ACR:Nussir% ASA ACRO_vow ;
+Wega% Mining% ASA+MWE+N+Prop+Sem/Org+ACR:Wega% Mining% ASA ACRO_vow ;
 GeoVista% AB+MWE+N+Prop+Sem/Org+ACR:GeoVista% AB ACRO_vow ;
 Bjørn% Bygg% AS+MWE+N+Prop+Sem/Org+ACR:Bjørn% Bygg% AS ACRO_cons ;
 Bjørn% Bygg% AS+MWE+N+Prop+Sem/Org+Err/Orth+ACR:Bjørn% bygg% AS ACRO_cons ;
