@@ -650,7 +650,7 @@ Radisson-SAS+N+Prop+Sem/Org+ACR:Radisson-SAS ACRO_BERN ;
 SE+N+Prop+Sem/Plc+ACR:SE ACRO_vow ; ! what place? Sweden
 SEK+N+Sem/Money+ACR:SEK ACRONOUN_cons ;
 SFO+N+Sem/Build+ACR:SFO ACRO_vow ;
-NuorajTV+N+Prop+Sem/Org_Prod-vis+ACR:NuorajTV ACRO_cons ;
+NuorajTV+N+Prop+Sem/Org_Prod-vis+ACR:Nuoraj9TV ACRO_cons ;
 NuorajTV+Err/Hyph+N+Prop+Sem/Org_Prod-vis+ACR:Nuoraj9-tv ACRO_cons ;
 NuorajTV+Err/Orth+N+Prop+Sem/Org_Prod-vis+ACR:NuorajTv ACRO_cons ;
 NuorajTV+Err/SpaceCmp+N+Prop+Sem/Org_Prod-vis+ACR:Nuoraj% TV ACRO_cons ;
